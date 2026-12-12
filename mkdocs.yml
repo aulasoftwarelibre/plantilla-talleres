@@ -68,7 +68,9 @@ extra_css:
 
 plugins:
   - search
-  - social
+  # Requiere Cairo: solo se activa en CI
+  - social:
+      enabled: !ENV [CI, false]
   - git-revision-date-localized:
       type: date
 
@@ -97,13 +99,11 @@ markdown_extensions:
   - pymdownx.magiclink:
       normalize_issue_symbols: true
       repo_url_shorthand: true
-      user: squidfunk
-      repo: mkdocs-material
+      user: aulasoftwarelibre
+      repo: plantilla-talleres
   - pymdownx.mark
   - pymdownx.smartsymbols
-  - pymdownx.snippets:
-      auto_append:
-        - includes/mkdocs.md
+  - pymdownx.snippets
   - pymdownx.superfences:
       custom_fences:
         - name: mermaid

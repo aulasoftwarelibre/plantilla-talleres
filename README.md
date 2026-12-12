@@ -24,19 +24,20 @@ Una vez creado el repositorio siga las siguientes instrucciónes para configurar
 
 1. Accede a la carpeta desde la consola:
 
-        cd taller-de-introduccion-a-linux/
+        cd nombre-del-repositorio-creado/
 
-1. Configura el entorno para ello instalamos [poetry](https://python-poetry.org/) un gestor de paquetes de python:
+1. Instala [mise](https://mise.jdx.dev/getting-started.html), que gestiona las versiones de Python y [uv](https://docs.astral.sh/uv/):
 
-        curl -sSL https://raw.githubusercontent.com/python-poetry/poetry/master/get-poetry.py | python -
+        curl https://mise.run | sh
 
-1. Instalamos los requisitos:
+1. Instala las herramientas:
 
-        poetry install
+        mise trust
+        mise install
 
 1. Levantamos el "servidor" de mkdocs para ver los cambios en tiempo real:
 
-        poetry run mkdocs serve  
+        mise run serve
 
 Tras esto recibiras una salida por consola con una ip a tu localhost similar esta:
 
@@ -46,7 +47,13 @@ Simplemente pulsa Crtl y haz click y te redireccionará al curso. Ahora solo tie
 
 ## Uso
 
-Edita el fichero mkdocs.yml. Especialmente las secciones de información al inicio y navegación al final.
+Edita el fichero mkdocs.yml. Especialmente las secciones de información al inicio, `user` y `repo` de `pymdownx.magiclink` y navegación al final.
+
+Tareas disponibles:
+
+- `mise run serve`: sirve la documentación en local.
+- `mise run build`: genera el sitio en `site/`.
+- `mise run deploy`: publica en GitHub Pages. GitHub Actions lo ejecuta en cada push a `main` o `master`.
 
 ## Licencia
 
