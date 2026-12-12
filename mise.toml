@@ -13,14 +13,14 @@ run = "uv sync --locked"
 [tasks.serve]
 description = "Sirve la documentación en local"
 depends = ["install"]
-run = "uv run mkdocs serve --livereload"
+run = "uv run zensical serve"
 
 [tasks.build]
 description = "Genera el sitio en site/"
 depends = ["install"]
-run = "uv run mkdocs build --strict"
+run = "uv run zensical build --clean --strict"
 
 [tasks.deploy]
 description = "Publica el sitio en GitHub Pages"
 depends = ["build"]
-run = "uv run mkdocs gh-deploy --force"
+run = "uv run ghp-import --no-jekyll --push --force site"
