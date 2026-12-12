@@ -21,9 +21,12 @@ theme:
     - content.action.view
     - content.code.annotate
     - content.code.copy
+    - content.tabs.link
     - navigation.instant
     - navigation.footer
+    - navigation.top
     - navigation.tracking
+    - search.highlight
   icon:
     logo: material/git
   name: "material"
@@ -71,6 +74,7 @@ extra_css:
 
 plugins:
   - search
+  - glightbox
   - social
   - git-revision-date-localized:
       type: date
@@ -110,6 +114,8 @@ markdown_extensions:
         - name: mermaid
           class: mermaid
           format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
   - pymdownx.tasklist:
       custom_checkbox: true
   - pymdownx.tilde
