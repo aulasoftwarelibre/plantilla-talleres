@@ -27,6 +27,7 @@ theme:
   icon:
     logo: material/git
   name: "material"
+  variant: classic
   language: "es"
   palette:
     # Palette toggle for automatic mode
@@ -36,11 +37,13 @@ theme:
         name: Switch to light mode
     - media: "(prefers-color-scheme: light)"
       scheme: default
+      primary: custom
       toggle:
         icon: material/toggle-switch-off-outline
         name: Switch to dark mode
     - media: "(prefers-color-scheme: dark)"
       scheme: slate
+      primary: custom
       toggle:
         icon: material/toggle-switch
         name: Switch to system preference
