@@ -6,7 +6,7 @@
 
 <div align="center">
 
-![built by developers](https://img.shields.io/badge/built%20by-developers%20%3C%2F%3E-orange.svg?longCache=true&style=for-the-badge) ![made with mkdocs](https://img.shields.io/badge/made%20with-mkdocs-green.svg?longCache=true&style=for-the-badge) ![uses git](https://img.shields.io/badge/uses-git-blue.svg?longCache=true&style=for-the-badge)
+![built by developers](https://img.shields.io/badge/built%20by-developers%20%3C%2F%3E-orange.svg?longCache=true&style=for-the-badge) ![made with zensical](https://img.shields.io/badge/made%20with-zensical-green.svg?longCache=true&style=for-the-badge) ![uses git](https://img.shields.io/badge/uses-git-blue.svg?longCache=true&style=for-the-badge)
 
 </div>
 
@@ -35,7 +35,7 @@ Una vez creado el repositorio siga las siguientes instrucciónes para configurar
         mise trust
         mise install
 
-1. Levantamos el "servidor" de mkdocs para ver los cambios en tiempo real:
+1. Levantamos el "servidor" de [Zensical](https://zensical.org) para ver los cambios en tiempo real:
 
         mise run serve
 

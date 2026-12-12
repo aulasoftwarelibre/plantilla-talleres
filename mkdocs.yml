@@ -68,9 +68,7 @@ extra_css:
 
 plugins:
   - search
-  # Requiere Cairo: solo se activa en CI
-  - social:
-      enabled: !ENV [CI, false]
+  - social
   - git-revision-date-localized:
       type: date
 
